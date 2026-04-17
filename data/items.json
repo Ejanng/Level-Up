@@ -1,0 +1,48 @@
+{
+  "wood": {
+    "name": "Wood",
+    "description": "Basic building material",
+    "weight": 1,
+    "stackable": true
+  },
+  "stone": {
+    "name": "Stone",
+    "description": "Durable building material",
+    "weight": 2,
+    "stackable": true
+  },
+  "metal_scrap": {
+    "name": "Metal Scrap",
+    "description": "Refined metal for crafting",
+    "weight": 3,
+    "stackable": true
+  },
+  "fiber": {
+    "name": "Plant Fiber",
+    "description": "Organic material for crafting",
+    "weight": 1,
+    "stackable": true
+  },
+  "spear": {
+    "name": "Wooden Spear",
+    "description": "Basic melee weapon",
+    "weight": 5,
+    "stackable": false,
+    "equipment_slot": "weapon"
+  },
+  "basic_armor": {
+    "name": "Basic Armor",
+    "description": "Reduces incoming damage",
+    "weight": 10,
+    "stackable": false,
+    "equipment_slot": "armor"
+  },
+  "health_potion": {
+    "name": "Health Potion",
+    "description": "Restores 20 health",
+    "weight": 1,
+    "stackable": true,
+    "consumable": true,
+    "restore_health": 20
+  }
+}

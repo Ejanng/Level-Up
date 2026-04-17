@@ -1,0 +1,30 @@
+# Godot 4+ specific ignores
+.godot/
+*.import
+*.translation
+
+# Build and export directories
+/android/
+/build/
+/export/
+*.exe
+*.elf
+*.so
+*.dylib
+*.dll
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# User-specific settings
+*.sublime-project
+*.sublime-workspace

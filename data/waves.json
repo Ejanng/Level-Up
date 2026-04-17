@@ -1,0 +1,28 @@
+{
+  "wave_1": {
+    "day": 3,
+    "enemy_count": 3,
+    "base_health": 10,
+    "base_damage": 5,
+    "description": "First wave - basic enemies"
+  },
+  "wave_2": {
+    "day": 6,
+    "enemy_count": 5,
+    "base_health": 15,
+    "base_damage": 7,
+    "description": "Second wave - stronger enemies"
+  },
+  "wave_3": {
+    "day": 9,
+    "enemy_count": 7,
+    "base_health": 20,
+    "base_damage": 10,
+    "description": "Third wave - many enemies"
+  },
+  "wave_default": {
+    "enemy_count_formula": "3 + (wave_number * 2)",
+    "health_formula": "10 + (wave_number * 5)",
+    "damage_formula": "5 + (wave_number * 2)"
+  }
+}

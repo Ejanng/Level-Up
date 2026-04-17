@@ -1,0 +1,34 @@
+{
+  "recipe_spear": {
+    "id": "recipe_spear",
+    "name": "Craft Wooden Spear",
+    "output_item": "spear",
+    "output_quantity": 1,
+    "required_items": {
+      "wood": 5,
+      "stone": 2
+    },
+    "craft_time": 5
+  },
+  "recipe_basic_armor": {
+    "id": "recipe_basic_armor",
+    "name": "Craft Basic Armor",
+    "output_item": "basic_armor",
+    "output_quantity": 1,
+    "required_items": {
+      "fiber": 10,
+      "metal_scrap": 3
+    },
+    "craft_time": 10
+  },
+  "recipe_health_potion": {
+    "id": "recipe_health_potion",
+    "name": "Brew Health Potion",
+    "output_item": "health_potion",
+    "output_quantity": 1,
+    "required_items": {
+      "fiber": 3
+    },
+    "craft_time": 3
+  }
+}

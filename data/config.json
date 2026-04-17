@@ -1,0 +1,31 @@
+{
+  "game_settings": {
+    "day_duration_seconds": 60,
+    "wave_interval_days": 3,
+    "starting_resources": {
+      "wood": 10,
+      "stone": 5,
+      "fiber": 3
+    }
+  },
+  "player_settings": {
+    "starting_health": 50,
+    "starting_weapon": "fist",
+    "attack_damage": 10,
+    "attack_cooldown": 0.5
+  },
+  "difficulty_settings": {
+    "easy": {
+      "enemy_health_multiplier": 0.8,
+      "enemy_damage_multiplier": 0.7
+    },
+    "normal": {
+      "enemy_health_multiplier": 1.0,
+      "enemy_damage_multiplier": 1.0
+    },
+    "hard": {
+      "enemy_health_multiplier": 1.3,
+      "enemy_damage_multiplier": 1.5
+    }
+  }
+}
